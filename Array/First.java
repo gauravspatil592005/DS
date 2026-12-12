@@ -1,6 +1,6 @@
 public class First{
     public static void main(String[] args) {
-        String[]arr=new String[size];
+        String[]arr=new String[3];
         arr[0]="shivaraj";
             arr[1]="gaurav";
                 arr[2]="yogesh";

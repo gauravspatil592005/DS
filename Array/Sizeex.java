@@ -1,5 +1,16 @@
-public class Sizeex{
+import java.util.Scanner;
+
+public class Sizeex {
     public static void main(String[] args) {
-        int arr[] = new int[size];
+        Scanner sc = new Scanner(System.in);
+        int size = sc.nextInt();
+
+        int number[] = new int[size];
+        for (int i = 0; i < size; i++) {
+            number[i] = sc.nextInt();
+        }
+        for (int i = 0; i < size; i++) {
+            System.out.println(number[i]);
+        }
     }
 }
