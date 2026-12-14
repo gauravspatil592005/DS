@@ -12,5 +12,11 @@ public class Sizeex {
         for (int i = 0; i < size; i++) {
             System.out.println(number[i]);
         }
+         int Y = sc.nextInt();
+        for(int i=0;i<number.length;i++){
+            if(number[i]==Y){
+System.out.println("found the index"+i);
+            }
+        }
     }
 }
