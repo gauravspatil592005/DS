@@ -22,7 +22,7 @@ public class Two_arr {
         //         System.out.print(arr[i][j] + "  ");
         //     }
         //     System.out.println();
-        // }
+        // }w2w32
         int Y=sc.nextInt();
         for(int i=0;i<row;i++){
               for(int j=0;i<column;j++){
