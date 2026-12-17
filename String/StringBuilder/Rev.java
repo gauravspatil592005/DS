@@ -12,6 +12,7 @@ public class Rev {
     //          sb.setCharAt(back, frontChar);
     //    }
     sb.reverse();
+    
        System.out.println(sb);
 
     // Reverse String using StringBuilder 
