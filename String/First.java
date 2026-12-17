@@ -4,9 +4,9 @@ public class First{
         String lastname="patil";
          String fullname=firstname+"  "+lastname;
          System.out.println(fullname.length());
-         for (int i = 0; i < fullname.length(); i++) {
+         //for (int i = 0; i < fullname.length(); i++) {
              System.out.println(fullname.charAt(1));
              
-         }
+        //Z }
     }
 }
